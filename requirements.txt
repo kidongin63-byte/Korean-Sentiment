@@ -1,0 +1,8 @@
+streamlit
+kiwipiepy
+scikit-learn
+transformers
+torch
+plotly
+pandas
+numpy
